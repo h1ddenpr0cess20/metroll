@@ -56,6 +56,19 @@ WebGL2 otherwise. Node 22.12 or later.
 | <kbd>P</kbd> / <kbd>Esc</kbd> | An intermission (pause). |
 | <kbd>M</kbd> | Sound on or off. |
 
+### With a controller
+
+| | |
+|---|---|
+| Left stick or d-pad | Roll. |
+| <kbd>A</kbd>, <kbd>X</kbd> or the right trigger | Rage. |
+| Right stick | Turn the view and tilt it; press it to put the view back. |
+| <kbd>LB</kbd> <kbd>RB</kbd> | Zoom. |
+| <kbd>Start</kbd> | Pause. |
+| In the menus | The stick or d-pad moves between the buttons, <kbd>A</kbd> presses one, <kbd>B</kbd> goes back (and out of the pause). Left and right on a slider move it. |
+
+Any standard pad works; on a PlayStation pad, ✕ is A and ○ is B.
+
 ### Speed is everything
 
 How hard Metroll hits someone depends on how fast it was going, in tiles a
