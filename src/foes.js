@@ -1,7 +1,7 @@
 import { CAST } from './models/cast/index.js';
 import { createRockMesh } from './rockboss.js';
 import { isBaked, ready } from './models/library.js';
-import { createFoeMeshes } from 'madness-engine/venue/foemesh';
+import { createFoeMeshes } from 'madness-classics/venue/foemesh';
 
 /**
  * Who is in the way: the annoying people of fifty years of metal, the posers
@@ -115,7 +115,7 @@ export const FOES = Object.freeze({
   pigeon: { name: 'Pigeon', blurb: 'Seen every canal in the Midlands. Has opinions about your tone.', move: 'fly', toughness: 2, power: 2, hype: 30, radius: 0.3, speed: 3.2 },
 });
 
-export { BOARD_DETAIL, FLIGHT, KNOCKED_OUT, STRIKE } from 'madness-engine/venue/foemesh';
+export { BOARD_DETAIL, FLIGHT, KNOCKED_OUT, STRIKE } from 'madness-classics/venue/foemesh';
 
 const engine = createFoeMeshes({ foes: FOES, cast: CAST, isBaked, ready });
 

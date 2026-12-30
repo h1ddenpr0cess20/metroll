@@ -2,8 +2,8 @@ import assert from 'node:assert/strict';
 import { test } from 'node:test';
 
 import * as GFX from 'madness-engine/gfx';
-import { createBumperMesh, createDropMesh, createLiftMesh, createPyroMesh } from 'madness-engine/scenery/gear/machinery';
-import { BUMPERS, BURSTS, DROPS, RIDES } from 'madness-engine/scenery/gear/travel';
+import { createBumperMesh, createDropMesh, createLiftMesh, createPyroMesh } from 'madness-classics/scenery/gear/machinery';
+import { BUMPERS, BURSTS, DROPS, RIDES } from 'madness-classics/scenery/gear/travel';
 import { createGig } from '../src/gig.js';
 import { VENUES } from '../src/venues/index.js';
 

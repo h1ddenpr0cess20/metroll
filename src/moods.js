@@ -1,15 +1,15 @@
-import bay from 'madness-engine/moods/bay';
-import berlin from 'madness-engine/moods/berlin';
-import birmingham from 'madness-engine/moods/birmingham';
-import nola from 'madness-engine/moods/nola';
-import norway from 'madness-engine/moods/norway';
-import nyc from 'madness-engine/moods/nyc';
-import strip from 'madness-engine/moods/strip';
-import tampa from 'madness-engine/moods/tampa';
-import wacken from 'madness-engine/moods/wacken';
-import warped from 'madness-engine/moods/warped';
-import whitby from 'madness-engine/moods/whitby';
-import woodstock from 'madness-engine/moods/woodstock';
+import bay from 'madness-classics/moods/bay';
+import berlin from 'madness-classics/moods/berlin';
+import birmingham from 'madness-classics/moods/birmingham';
+import nola from 'madness-classics/moods/nola';
+import norway from 'madness-classics/moods/norway';
+import nyc from 'madness-classics/moods/nyc';
+import strip from 'madness-classics/moods/strip';
+import tampa from 'madness-classics/moods/tampa';
+import wacken from 'madness-classics/moods/wacken';
+import warped from 'madness-classics/moods/warped';
+import whitby from 'madness-classics/moods/whitby';
+import woodstock from 'madness-classics/moods/woodstock';
 
 /**
  * Each track's mood, in the order of the tour (`venues/index.js`): its

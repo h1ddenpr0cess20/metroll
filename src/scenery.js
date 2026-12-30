@@ -1,6 +1,6 @@
-import { createExit as exit } from 'madness-engine/venue/scenery';
+import { createExit as exit } from 'madness-classics/venue/scenery';
 
-export { createVenueMeshes } from 'madness-engine/venue/scenery';
+export { createVenueMeshes } from 'madness-classics/venue/scenery';
 
 
 /** The way out of a track: the engine's frame with a lit sign, with this game's words on it. */
