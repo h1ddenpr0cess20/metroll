@@ -1,5 +1,5 @@
 import { DEMOS, goals } from './rating.js';
-import { MAX_INTEGRITY } from 'madness-engine/venue/integrity';
+import { MAX_INTEGRITY } from 'madness-classics/venue/integrity';
 import { VENUES } from './venues/index.js';
 
 /**

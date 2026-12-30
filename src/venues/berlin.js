@@ -1,6 +1,6 @@
-import { digger } from 'madness-engine/venue/dig';
+import { digger } from 'madness-classics/venue/dig';
 import { Venue } from '../venue.js';
-import { across, backTile, barred, branch, flat, wallTile, wash } from 'madness-engine/venue/helpers';
+import { across, backTile, barred, branch, flat, wallTile, wash } from 'madness-classics/venue/helpers';
 
 /**
  * Track 9: Berlin, 1995. Industrial: a power station that nobody has
